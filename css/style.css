@@ -1,0 +1,97 @@
+body {
+    background-color: #E5E9C5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.container .header h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+}
+
+.header {
+    background: linear-gradient(45deg, #016B61, #016B61);
+    border-radius: 8px 8px 0 0;
+}
+
+.input-title {
+    font-size: 18px;
+    color: #6b7280;
+}
+
+.input-title span {
+    color: #27ae60;
+}
+
+.input-title span:last-child {
+    color: #d4a373;
+}
+
+.btn-custom {
+    background-color: #016B61;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #70B2B2;
+}
+
+.table th, .table td {
+    text-align: center;
+}
+
+.table th {
+    background-color: #f5f5f5;
+}
+
+td button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 4px;
+    transition: background-color 0.3s;
+}
+
+td button.visit {
+    background-color: #016B61;
+    color: #fff;
+}
+
+td button.visit:hover {
+    background-color: #70B2B2;
+}
+
+td button.delete {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+td button.delete:hover {
+    background-color: #c0392b;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    .header .display-4 {
+        font-size: 28px;
+    }
+
+    .btn-custom {
+        width: 100%;
+    }
+}

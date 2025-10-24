@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="container py-4">
+        <div class="header text-center p-3 mb-3">
+            <h1 class="display-4 text-white">Bookmarker</h1>
+        </div>
+        <div class="input-title text-center mb-3">
+            <span class="me-2"><i class="fa-solid fa-leaf text-success"></i></span> Bookmark your favorite sites <span class="ms-2"><i class="fa-solid fa-leaf text-success"></i></span>
+        </div>
+        <div class="mb-3">
+            <div class="label fw-bold mb-1 d-flex align-items-center">
+                <i class="fas fa-bookmark me-2"></i> Site Name
+            </div>
+            <input type="text" id="bookmarkName" class="form-control mb-2" placeholder="Bookmark Name">
+            <div id="nameError" class="text-danger mb-2" style="display: none;">Please enter a bookmark name.</div>
+            <div class="label fw-bold mb-1 d-flex align-items-center">
+                <i class="fas fa-link me-2"></i> Site URL
+            </div>
+            <input type="text" id="bookmarkUrl" class="form-control mb-2" placeholder="Website URL">
+            <div id="urlError" class="text-danger mb-2" style="display: none;">Please enter a valid URL (e.g., https://example.com).</div>
+            <button onclick="addBookmark()" class="btn btn-custom w-25 mx-auto d-block mt-2">Submit</button>
+        </div>
+        <table class="table mt-3">
+            <thead>
+                <tr>
+                    <th>Index</th>
+                    <th>Website Name</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="bookmarkList"></tbody>
+        </table>
+    </div>
+    <script src="./js/index.js"></script>
+</body>
+</html>
